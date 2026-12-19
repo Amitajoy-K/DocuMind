@@ -1,0 +1,11 @@
+Artificial Intelligence is a technology that enables
+machines to perform tasks that normally require
+human intelligence.
+
+Machine Learning is a branch of Artificial Intelligence.
+It allows computers to learn from data and improve
+their performance without being explicitly programmed.
+
+Generative AI is a type of artificial intelligence
+that can create new content such as text, images,
+music and code.
