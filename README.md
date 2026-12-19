@@ -70,3 +70,56 @@ Amita K
 ## Project Status
 
 Week 1 – Completed
+
+## Week 2 - Prompt Templates and Document Processing
+
+DocuMind has been upgraded with document processing
+and multiple AI-powered features.
+
+### New Features
+
+1. **Document Section Splitting**
+   - Splits Markdown documents into individual sections.
+   - Detects Markdown headings and blank lines.
+
+2. **Document Summarization**
+   - Summarizes each section separately.
+   - Combines individual summaries into one final summary.
+
+3. **Key Points Extraction**
+   - Extracts 5-8 important points from the document.
+
+4. **Quiz Generation**
+   - Generates 3-5 questions with answers.
+   - Useful for student revision.
+
+5. **Conversation Follow-up**
+   - Allows users to ask questions about the document.
+   - Maintains conversation history.
+   - Provides context-aware answers.
+
+### Week 2 Files
+
+- `prompts.py` - Prompt templates.
+- `document_utils.py` - Section splitting and summarization.
+- `conversation.py` - Conversation management.
+- `sample_document.md` - Multi-section sample document.
+- `test_sections.py` - Section splitting test.
+- `test_summary.py` - Summary test.
+- `test_key_points.py` - Key points test.
+- `test_quiz.py` - Quiz test.
+- `test_conversation.py` - Follow-up conversation test.
+
+### Run Week 2 Tests
+
+```bash
+python test_sections.py
+python test_summary.py
+python test_key_points.py
+python test_quiz.py
+python test_conversation.py
+```
+
+### Project Status
+
+Week 1 and Week 2 completed.
