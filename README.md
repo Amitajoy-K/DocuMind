@@ -123,3 +123,47 @@ python test_conversation.py
 ### Project Status
 
 Week 1 and Week 2 completed.
+
+
+## Week 3 – Retrieval-Augmented Generation (RAG)
+
+### Features
+- Extract text from PDF documents using PyPDF.
+- Split documents into chunks with overlapping text.
+- Generate text embeddings using Gemini Embeddings API.
+- Cache embeddings using JSON.
+- Calculate cosine similarity.
+- Retrieve relevant document chunks based on user questions.
+- Generate answers using retrieved document context.
+- Display source PDF filenames.
+- Support multiple PDF documents.
+- Interactive /ask command for asking questions.
+
+### Technologies Used
+- Python
+- Google Gemini API
+- PyPDF
+- JSON
+- Python-dotenv
+
+### How to Run
+
+1. Install dependencies:
+
+   pip install -r requirements.txt
+
+2. Add your Gemini API key to the .env file:
+
+   GEMINI_API_KEY=your_api_key
+
+3. Place PDF files inside the documents folder.
+
+4. Run the application:
+
+   python rag_chat.py
+
+5. Ask questions:
+
+   /ask What is Artificial Intelligence?
+
+6. Type quit to exit.
